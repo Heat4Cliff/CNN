@@ -1,0 +1,28 @@
+CLASSIFICATION REPORT - CNN BATIK NUSANTARA
+============================================================
+                             precision    recall  f1-score   support
+
+            Aceh_Pintu_Aceh     0.5714    1.0000    0.7273         4
+                Bali_Barong     1.0000    1.0000    1.0000         4
+                 Bali_Merak     0.8000    1.0000    0.8889         4
+            DKI_Ondel_Ondel     1.0000    0.7500    0.8571         4
+     Jawa_Barat_Megamendung     1.0000    1.0000    1.0000         4
+           Jawa_Timur_Pring     1.0000    0.7500    0.8571         4
+           Kalimantan_Dayak     0.8000    1.0000    0.8889         4
+              Lampung_Gajah     1.0000    0.7500    0.8571         4
+         Madura_Mataketeran     1.0000    0.7500    0.8571         4
+                Maluku_Pala     1.0000    0.5000    0.6667         4
+                NTB_Lumbung     0.5000    0.5000    0.5000         4
+                Papua_Asmat     1.0000    0.5000    0.6667         4
+          Papua_Cendrawasih     1.0000    0.7500    0.8571         4
+                 Papua_Tifa     0.6667    1.0000    0.8000         4
+                Solo_Parang     0.6000    0.7500    0.6667         4
+   Sulawesi_Selatan_Lontara     0.8000    1.0000    0.8889         4
+Sumatera_Barat_Rumah_Minang     1.0000    0.7500    0.8571         4
+   Sumatera_Utara_Boraspati     0.6667    1.0000    0.8000         4
+          Yogyakarta_Kawung     1.0000    1.0000    1.0000         4
+          Yogyakarta_Parang     0.6667    0.5000    0.5714         4
+
+                   accuracy                         0.8125        80
+                  macro avg     0.8536    0.8125    0.8104        80
+               weighted avg     0.8536    0.8125    0.8104        80
